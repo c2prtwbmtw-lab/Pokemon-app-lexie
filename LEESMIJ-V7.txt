@@ -5,3 +5,5 @@
 Dit is een eerste testuitbreiding. Seriecodes zijn een beperkte lokale lijst, niet online geverifieerd. Variantdekking hangt af van TCGdex; ontbrekende varianten kunnen handmatig worden ingevoerd. Centering is handmatig, PSA-prijzen blijven handmatig. Geen automatische grading of volledige masterset-telling.
 
 V7.1: Cardmarket via TCGdex, trend/gemiddelde, laagste prijs, 7/30 dagen en bronupdate indien beschikbaar. Speciale varianten zonder betrouwbare koppeling blijven onbekend. PSA-prijzen niet inbegrepen.
+
+V7.2: vervang uitsluitend lexie-v7.js op GitHub. Nieuwe compacte donkere portfolio-stijl. Setvoortgang telt unieke kaartnummers, geen mastersetvarianten.
