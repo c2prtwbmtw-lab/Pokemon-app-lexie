@@ -1,0 +1,7 @@
+1. Exporteer eerst de collectie in de bestaande app.
+2. Upload lexie-v7.js naar de hoofdmap van Pokemon-app-lexie op GitHub.
+3. Open index.html op GitHub, kies Edit en voeg direct na <script src="app.js"></script> de regel <script src="lexie-v7.js"></script> toe. Commit changes.
+4. Open de app opnieuw. De bestaande opslag blijft dezelfde.
+Dit is een eerste testuitbreiding. Seriecodes zijn een beperkte lokale lijst, niet online geverifieerd. Variantdekking hangt af van TCGdex; ontbrekende varianten kunnen handmatig worden ingevoerd. Centering is handmatig, PSA-prijzen blijven handmatig. Geen automatische grading of volledige masterset-telling.
+
+V7.1: Cardmarket via TCGdex, trend/gemiddelde, laagste prijs, 7/30 dagen en bronupdate indien beschikbaar. Speciale varianten zonder betrouwbare koppeling blijven onbekend. PSA-prijzen niet inbegrepen.
